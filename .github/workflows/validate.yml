@@ -1,0 +1,24 @@
+name: Validate public project
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compile Python
+        run: python -m py_compile scripts/*.py tests/test_public_files.py
+      - name: Check shell syntax
+        run: bash -n scripts/*.sh examples/*.sh
+      - name: Validate JSON
+        run: python -c "import json; json.load(open('examples/servers.example.json'))"
+      - name: Run tests
+        run: python tests/test_public_files.py
+      - name: Check required structure
+        run: test -f README.md && test -f README_RU.md && test -f LICENSE && test -d docs && test -d scripts && test -d skills

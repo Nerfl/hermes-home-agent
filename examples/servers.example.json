@@ -1,0 +1,14 @@
+[
+  {
+    "name": "example-primary",
+    "host": "example.com",
+    "port": 443,
+    "country": "YOUR_EXPECTED_COUNTRY"
+  },
+  {
+    "name": "example-secondary",
+    "host": "example.com",
+    "port": 443,
+    "country": "YOUR_EXPECTED_COUNTRY"
+  }
+]

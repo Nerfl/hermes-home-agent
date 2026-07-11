@@ -1,0 +1,13 @@
+# Sanitized public example. Keep secrets in a local .env file.
+platforms:
+  telegram:
+    allow_from:
+      - 123456789
+    allow_admin_from:
+      - 123456789
+    groups_enabled: false
+
+monitoring:
+  expected_vpn_country: NL
+  backup_directory: YOUR_BACKUP_DIRECTORY
+  public_ip: 203.0.113.10
