@@ -4,6 +4,8 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/Nerfl/hermes-home-agent?display_name=tag&sort=semver)](https://github.com/Nerfl/hermes-home-agent/releases/latest) [![MIT License](https://img.shields.io/github/license/Nerfl/hermes-home-agent)](https://github.com/Nerfl/hermes-home-agent/blob/main/LICENSE) [![Validate public project](https://github.com/Nerfl/hermes-home-agent/actions/workflows/validate.yml/badge.svg)](https://github.com/Nerfl/hermes-home-agent/actions/workflows/validate.yml) [![Security check](https://github.com/Nerfl/hermes-home-agent/actions/workflows/security-check.yml/badge.svg)](https://github.com/Nerfl/hermes-home-agent/actions/workflows/security-check.yml) [![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)](#architecture) [![Termux](https://img.shields.io/badge/Termux-000000)](#quick-start) [![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white)](#architecture) [![ARM64](https://img.shields.io/badge/ARM64-aarch64-0091BD)](#architecture)
 
+![Hermes Home Agent running on Android with Termux, Debian and Telegram](docs/images/hermes-home-agent-cover.png)
+
 **Русская версия: [README_RU.md](README_RU.md)**
 
 ```text

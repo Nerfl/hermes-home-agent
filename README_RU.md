@@ -4,6 +4,8 @@
 
 **Английская версия: [README.md](README.md)**
 
+![Hermes Home Agent — домашний ИИ-агент на Android, Termux, Debian и Telegram](docs/images/hermes-home-agent-cover.png)
+
 ```text
 Старый Android-смартфон
         → Круглосуточный AI-агент
