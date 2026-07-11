@@ -54,7 +54,20 @@ flowchart TD
 
 ## Screenshots
 
-This first public release contains placeholders only. No private screenshots are included. See [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
+These real demonstration reports show the public, read-only monitoring views without private infrastructure details.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/images/screenshots/home-dashboard.png"><img src="docs/images/screenshots/home-dashboard.png" alt="Home Dashboard" width="100%"></a><br><strong>Home Dashboard</strong><br><sub>Gateway, resources, VPN availability, backups and monitoring at a glance.</sub></td>
+<td align="center" width="50%"><a href="docs/images/screenshots/infrastructure-monitoring.png"><img src="docs/images/screenshots/infrastructure-monitoring.png" alt="Infrastructure Monitoring" width="100%"></a><br><strong>Infrastructure Monitoring</strong><br><sub>Location-level availability and latency for monitored TCP services.</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/images/screenshots/device-health.png"><img src="docs/images/screenshots/device-health.png" alt="Device Health" width="100%"></a><br><strong>Device Health</strong><br><sub>Battery, temperature, memory, storage, connectivity and Gateway status.</sub></td>
+<td align="center" width="50%"><a href="docs/images/screenshots/automation-backups.png"><img src="docs/images/screenshots/automation-backups.png" alt="Automation and Backups" width="100%"></a><br><strong>Automation &amp; Backups</strong><br><sub>Scheduled backup validation and quiet monitoring intervals.</sub></td>
+</tr>
+</table>
+
+See [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md) for the documentation index.
 
 ## Quick Start
 

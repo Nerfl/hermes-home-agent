@@ -55,7 +55,20 @@ Telegram
 
 ## Скриншоты
 
-В первой публичной версии используются только заглушки. Реальные скриншоты не добавляются. Подробности — в [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
+Эти реальные демонстрационные отчёты показывают публичные read-only-представления мониторинга без деталей частной инфраструктуры.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/images/screenshots/home-dashboard.png"><img src="docs/images/screenshots/home-dashboard.png" alt="Общая панель" width="100%"></a><br><strong>Общая панель</strong><br><sub>Gateway, ресурсы, VPN, резервные копии и мониторинг в одном отчёте.</sub></td>
+<td align="center" width="50%"><a href="docs/images/screenshots/infrastructure-monitoring.png"><img src="docs/images/screenshots/infrastructure-monitoring.png" alt="Мониторинг инфраструктуры" width="100%"></a><br><strong>Мониторинг инфраструктуры</strong><br><sub>Доступность и задержка TCP-сервисов по локациям.</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/images/screenshots/device-health.png"><img src="docs/images/screenshots/device-health.png" alt="Состояние устройства" width="100%"></a><br><strong>Состояние устройства</strong><br><sub>Батарея, температура, память, хранилище, интернет и Gateway.</sub></td>
+<td align="center" width="50%"><a href="docs/images/screenshots/automation-backups.png"><img src="docs/images/screenshots/automation-backups.png" alt="Автоматизация и резервные копии" width="100%"></a><br><strong>Автоматизация и резервные копии</strong><br><sub>Плановая проверка архивов и тихий мониторинг по расписанию.</sub></td>
+</tr>
+</table>
+
+Подробности — в [docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
 
 ## Быстрый старт
 

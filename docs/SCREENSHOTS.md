@@ -1,11 +1,10 @@
 # Screenshots
 
-No real screenshots are included in version 0.1.0.
+Version 0.1.0 includes four sanitized demonstration screenshots from the public read-only reports:
 
-Suggested future placeholders:
+- [Home Dashboard](images/screenshots/home-dashboard.png) — Gateway, resources, VPN availability, backups and monitoring.
+- [Infrastructure Monitoring](images/screenshots/infrastructure-monitoring.png) — location-level availability and latency for monitored TCP services.
+- [Device Health](images/screenshots/device-health.png) — battery, temperature, memory, storage, connectivity and Gateway status.
+- [Automation & Backups](images/screenshots/automation-backups.png) — scheduled backup validation and quiet monitoring intervals.
 
-- `[Screenshot placeholder: Hermes Home status]`
-- `[Screenshot placeholder: Telegram report]`
-- `[Screenshot placeholder: Termux:Boot flow]`
-
-Before adding images, redact IDs, usernames, IP addresses, domains, node names, notifications, tokens and personal data. Synthetic screenshots are preferred.
+The images contain no production credentials, private configuration, runtime state, personal data, real network identifiers or server details. New screenshots must be checked for the same categories before publication.
